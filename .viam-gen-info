@@ -1,0 +1,13 @@
+{
+  "module_name": "h3065",
+  "visibility": "public",
+  "namespace": "nfranczak",
+  "language": "go",
+  "resource_type": "component",
+  "resource_subtype": "servo",
+  "model_name": "h3065",
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2026-03-23T19:27:36.30053398Z",
+  "module_readme_link": "README.md"
+}
